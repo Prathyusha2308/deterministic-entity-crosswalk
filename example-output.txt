@@ -1,0 +1,4 @@
+S1 | M1 | matched
+S2 | None | ambiguous
+S3 | None | unmatched
+S4 | None | unmatched
